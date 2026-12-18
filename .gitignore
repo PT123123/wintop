@@ -10,3 +10,5 @@
 *.sln
 *.user
 CMakeFiles/
+# 内部工作记忆（含本机绝对路径）
+/.workbuddy/
